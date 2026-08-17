@@ -1,73 +1,166 @@
-# React + TypeScript + Vite
+# 😊 Emotion Detection System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web-based **Emotion Detection System** that analyzes facial expressions and identifies the user's emotional state. The project provides an interactive interface for detecting emotions such as **Happy, Sad, and Angry**.
 
-Currently, two official plugins are available:
+## 📌 Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Emotion detection is an application of Artificial Intelligence and Computer Vision that attempts to recognize human emotions from facial expressions.
 
-## React Compiler
+This project provides a simple and user-friendly interface where facial expressions can be analyzed to identify the corresponding emotion.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The project is developed using **React, TypeScript, and Vite**, providing a fast and responsive web application.
 
-## Expanding the ESLint configuration
+## 🎯 Objectives
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+* Detect emotions from facial expressions.
+* Provide a simple and interactive user interface.
+* Demonstrate the use of AI-based emotion recognition.
+* Build a beginner-friendly Deep Learning/AI project.
+* Create a foundation that can be extended with additional emotions and real-time detection.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 😃 Supported Emotions
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+The current project focuses on:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+* 😊 **Happy**
+* 😢 **Sad**
+* 😡 **Angry**
+
+## ✨ Features
+
+* 🎭 Facial expression-based emotion detection
+* 🖥️ Simple and responsive web interface
+* ⚡ Fast development and build environment using Vite
+* ⚛️ React-based frontend
+* 📘 TypeScript support
+* 🔄 Interactive user experience
+* 🚀 Easy to extend with additional emotions
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose                    |
+| ---------- | -------------------------- |
+| React      | User interface             |
+| TypeScript | Application development    |
+| Vite       | Development and build tool |
+| HTML5      | Web structure              |
+| CSS        | Styling                    |
+| JavaScript | Application logic          |
+
+## 📂 Project Structure
+
+```text
+Detect-emotions-Happy-Sad-Angry/
+│
+├── src/
+│   ├── components/
+│   ├── assets/
+│   └── ...
+│
+├── public/
+├── index.html
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── vite.config.ts
+├── eslint.config.js
+└── README.md
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+> The exact contents of the `src` directory may change as the project is developed.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🚀 Installation
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/manju6888/Detect-emotions-Happy-Sad-Angry.git
 ```
+
+### 2. Open the project
+
+```bash
+cd Detect-emotions-Happy-Sad-Angry
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+The application will be available at the local URL displayed in your terminal.
+
+## 🖥️ How It Works
+
+The basic workflow of the system is:
+
+```text
+User
+  ↓
+Facial Expression Input
+  ↓
+Image / Face Processing
+  ↓
+Emotion Analysis
+  ↓
+Emotion Classification
+  ↓
+Happy / Sad / Angry
+  ↓
+Result Display
+```
+
+## 🔮 Future Enhancements
+
+The project can be further improved by adding:
+
+* Real-time webcam emotion detection
+* More emotion categories such as **Neutral, Fear, Surprise, and Disgust**
+* Deep Learning CNN model integration
+* Improved prediction accuracy
+* Confidence percentage for predictions
+* Emotion history and analytics
+* Mobile-friendly interface
+* Model training and evaluation dashboard
+
+## 🎓 Applications
+
+Emotion detection can be useful in areas such as:
+
+* Human-Computer Interaction
+* E-learning systems
+* Customer feedback analysis
+* Entertainment applications
+* Interactive AI assistants
+* User experience analysis
+* Smart classroom systems
+
+## 📊 Project Type
+
+**Domain:** Artificial Intelligence / Deep Learning / Computer Vision
+
+**Project Level:** B.Tech Mini Project
+
+**Application Type:** Web Application
+
+## 👨‍💻 Author
+
+**Manjunadh N**
+
+GitHub:
+https://github.com/manju6888
+
+## 📄 License
+
+This project is intended for educational and learning purposes.
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star!

@@ -1,3 +1,5 @@
+https://qztrmk-cboz8i9ec-arcadawebapps5.vercel.app/
+
 # 😊 Emotion Detection System
 
 A web-based **Emotion Detection System** that analyzes facial expressions and identifies the user's emotional state. The project provides an interactive interface for detecting emotions such as **Happy, Sad, and Angry**.
